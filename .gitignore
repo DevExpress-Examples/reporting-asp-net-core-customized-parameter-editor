@@ -10,3 +10,13 @@
 **/wwwroot/js/site.thirdparty.bundle.js
 **/wwwroot/js/viewer.part.bundle.js
 **/package-lock.json
+
+# Local npm settings, lock file, backups, generated bundles
+.npmrc
+package-lock.json
+*.bak
+**/wwwroot/css/ace/
+[Bb]in/
+[Oo]bj/
+node_modules/
+**/wwwroot/css/icons/
